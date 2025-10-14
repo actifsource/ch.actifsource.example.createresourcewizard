@@ -23,4 +23,4 @@ public class SpecificPackage {
   }
   
 }
-/* Actifsource ID=[c1a07b92-fc09-11e0-b756-0dc1d96a76cb,ch.actifsource.example.createresourcewizard.specific,sCUUmSdzJhkLz7abwGPTmzS7irI=] */
+/* Actifsource ID=[c1a07b92-fc09-11e0-b756-0dc1d96a76cb,ch.actifsource.example.createresourcewizard.specific,KKPIOVZ+xM/joNrMZVLIvjjXaGc=] */
