@@ -24,6 +24,10 @@ public class RootClass extends DynamicResource implements IRootClass {
     super(IRootClass.TYPE_ID);
   }
   
+  public RootClass(ch.actifsource.core.Resource resource) {
+    super(resource, IRootClass.TYPE_ID);
+  }
+  
   public RootClass(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, IRootClass.TYPE_ID);
   }
@@ -113,4 +117,4 @@ public class RootClass extends DynamicResource implements IRootClass {
   }
   
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,1ec6bd95-bed3-11eb-a569-918f3c9a692e,q1XV4w2OW1fFly6GwuA7hmOaps4=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,1ec6bd95-bed3-11eb-a569-918f3c9a692e,ZmZpxuWwvgeq1JglzpWW87758Oo=] */

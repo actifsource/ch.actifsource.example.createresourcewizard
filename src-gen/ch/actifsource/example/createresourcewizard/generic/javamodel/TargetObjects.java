@@ -24,6 +24,10 @@ public class TargetObjects extends DynamicResource implements ITargetObjects {
     super(ITargetObjects.TYPE_ID);
   }
   
+  public TargetObjects(ch.actifsource.core.Resource resource) {
+    super(resource, ITargetObjects.TYPE_ID);
+  }
+  
   public TargetObjects(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, ITargetObjects.TYPE_ID);
   }
@@ -61,4 +65,4 @@ public class TargetObjects extends DynamicResource implements ITargetObjects {
   }
 
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,49d8be2c-bed3-11eb-a569-918f3c9a692e,dHZJKj4m5/JPnBMfskzSLZlnyuc=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,49d8be2c-bed3-11eb-a569-918f3c9a692e,YI0a/kVvjKZ2MdA4uZ24wMd185g=] */
